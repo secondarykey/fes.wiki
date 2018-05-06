@@ -1,1 +1,3 @@
-Welcome to the fes wiki!
+[使い方](Manual)
+
+[テンプレートAPI](Template API)
