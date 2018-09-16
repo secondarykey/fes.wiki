@@ -14,7 +14,7 @@ Xxxxx.Key.StringID でデータのIDを取得できます。
 
 サイトテンプレート内で
 ```
-{{ template page_template }}
+{{ template "page_template" . }}
 ```
 と記述するとそのページのテンプレートを読み込みます。
 ※現在テンプレートへの直接アクセスは行っていません。
