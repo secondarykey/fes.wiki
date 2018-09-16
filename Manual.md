@@ -9,7 +9,7 @@
     <title>{{ .Site.Name }} {{ .Page.Name }}</title>
   </head>
   <body>
-  {{ template page_template}}
+  {{ template "page_template" . }}
   </body>
 </html>
 ```
