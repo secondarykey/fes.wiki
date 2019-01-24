@@ -2,10 +2,10 @@
 
 datastore内のデータは
 
-Site
-Tetmplate -> TetmplateData
-Page -> PageData
-File -> FileData
+* Site
+* Tetmplate -> TetmplateData
+* Page -> PageData
+* File -> FileData
 
 になります。
 XxxxDataはそれぞれのコンテンツ（FileDataはバイナリデータ）が入っています。
