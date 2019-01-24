@@ -3,6 +3,7 @@
 datastore内のデータは
 
 * Site
+* HTML
 * Tetmplate -> TetmplateData
 * Page -> PageData
 * File -> FileData
